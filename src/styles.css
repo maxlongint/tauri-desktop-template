@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "UbuntuSansMono Nerd Font";
+  src: url("./assets/fonts/UbuntuSansMonoNerdFont-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "UbuntuSansMono Nerd Font";
+  src: url("./assets/fonts/UbuntuSansMonoNerdFont-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Smiley Sans";
+  src: url("./assets/fonts/SmileySans-Oblique.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+}
+
+:root {
+  font-family: "UbuntuSansMono Nerd Font", "Smiley Sans", "Segoe UI", sans-serif;
+  color-scheme: light;
+  --background: #f7f9fa;
+  --foreground: #1c252b;
+  --card: #ffffff;
+  --primary: #176b61;
+  --primary-foreground: #ffffff;
+  --secondary: #e9f0ef;
+  --secondary-foreground: #243a38;
+  --muted: #f0f3f3;
+  --muted-foreground: #627074;
+  --accent: #e7efee;
+  --accent-foreground: #183a35;
+  --destructive: #b83232;
+  --border: #dce3e3;
+  --input: #cdd7d7;
+  --ring: #398f83;
+  --sidebar: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 760px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-size: 14px;
+}
+
+button,
+input {
+  font: inherit;
+}
